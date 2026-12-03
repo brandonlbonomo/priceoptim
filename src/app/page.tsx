@@ -15,15 +15,15 @@ import { properties } from "@/data/properties";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Bonomo Capital Group | Direct Stays in Houston, Niagara Falls & 30A + Real Estate Investment",
+      "Bonomo Capital Group | Investment, Equity and Credit Firm",
   },
   description:
-    "Book direct and save on 5-star short-term rentals in Houston, TX and Niagara Falls, NY — no platform fees. Bonomo Capital Group is a real estate investment firm operating a growing rental portfolio alongside private credit and private equity.",
+    "Bonomo Capital Group is an investment, equity and credit firm engaged in real estate development and acquisition.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Bonomo Capital Group | Direct Stays in Houston, Niagara Falls & 30A",
+    title: "Bonomo Capital Group | Investment, Equity and Credit Firm",
     description:
-      "Book direct and save on 5-star short-term rentals in Houston, Niagara Falls, and 30A. A real estate investment firm with a growing rental portfolio and private capital.",
+      "Bonomo Capital Group is an investment, equity and credit firm engaged in real estate development and acquisition.",
     url: "/",
   },
 };
