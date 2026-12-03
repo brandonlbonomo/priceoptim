@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   description:
     "Bonomo Capital Group is an investment, equity and credit firm engaged in real estate development and acquisition.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://bonomocapital.com"),
+  metadataBase: new URL("https://bonomocapital.com"),
   alternates: {
     canonical: "/",
   },
