@@ -28,10 +28,7 @@ export function Hero() {
             Real estate, acquired and held for the long term.
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-[16px] font-light leading-relaxed text-white/55">
-            Bonomo Capital Group acquires, builds, and redevelops residential
-            property — holding a growing portfolio of rental homes, including
-            short-term rentals we design and furnish in-house, and operating in
-            private credit and private equity.
+            Bonomo Capital Group is an investment, equity and credit firm engaged in real estate development and acquisition.
           </p>
 
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
