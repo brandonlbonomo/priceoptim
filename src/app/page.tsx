@@ -92,7 +92,7 @@ export default function HomePage() {
             name: "Bonomo Capital Group",
             legalName: "Bonomo Capital Group",
             description:
-              "A real estate investment firm acquiring, building, and redeveloping residential property, holding a growing rental portfolio, and operating in private credit and private equity.",
+              "Bonomo Capital Group is an investment, equity and credit firm engaged in real estate development and acquisition.",
             url: process.env.NEXT_PUBLIC_BASE_URL || "https://byblb.com",
             aggregateRating: {
               "@type": "AggregateRating",
