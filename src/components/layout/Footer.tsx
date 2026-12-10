@@ -31,11 +31,11 @@ export function Footer() {
           <div>
             <Link href="/" aria-label="Bonomo Capital Group — home" className="inline-block">
               <Image
-                src="/bonomo-logo-gold.png"
+                src="/bonomo-logo-light.png"
                 alt="Bonomo Capital Group"
-                width={1060}
-                height={720}
-                className="h-16 w-auto"
+                width={1578}
+                height={520}
+                className="h-14 w-auto"
               />
             </Link>
             <p className="mt-6 text-[13px] leading-relaxed text-white/45">

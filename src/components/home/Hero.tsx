@@ -16,10 +16,10 @@ export function Hero() {
         <div className="mx-auto max-w-5xl text-center">
           {/* The logo is the statement — front and center */}
           <Image
-            src="/bonomo-logo-gold.png"
+            src="/bonomo-logo-light.png"
             alt="Bonomo Capital Group"
-            width={1060}
-            height={720}
+            width={1578}
+            height={520}
             priority
             className="mx-auto h-auto w-[300px] sm:w-[500px] lg:w-[660px]"
           />

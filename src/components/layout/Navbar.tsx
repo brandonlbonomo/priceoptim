@@ -41,12 +41,12 @@ export function Navbar() {
             className="flex items-center justify-self-center"
           >
             <Image
-              src="/bonomo-logo-gold.png"
+              src="/bonomo-logo-navy.png"
               alt="Bonomo Capital Group"
-              width={1060}
-              height={720}
+              width={1578}
+              height={520}
               priority
-              className="h-16 w-auto sm:h-20 lg:h-24"
+              className="h-12 w-auto sm:h-16 lg:h-[72px]"
             />
           </Link>
 
