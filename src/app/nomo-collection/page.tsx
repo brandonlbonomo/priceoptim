@@ -58,7 +58,7 @@ export default function NomoCollectionPage() {
         <Container>
           <div className="mx-auto max-w-3xl py-20 text-center sm:py-24">
             <Image
-              src="/nomo/collection.jpg"
+              src="/nomo/collection-bronze.svg"
               alt="The NoMo Collection — Boutique Stays"
               width={886}
               height={886}
