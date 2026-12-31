@@ -17,7 +17,7 @@ export const reviews: Review[] = [
     rating: 5,
     date: "2025-03",
     text: "This place was perfect for our Niagara Falls trip! Super clean, well-stocked kitchen, and the location was great — just a few minutes from the State Park. Would definitely book again.",
-    hostResponse: "Thank you so much, Sarah! We're glad the kitchen and location worked out perfectly for your trip. We'd love to host you again!",
+    hostResponse: "Thank you so much, Sarah! We're glad the kitchen and location worked out perfectly for your trip. We'd love to welcome you back!",
   },
   {
     id: "r1-2",
@@ -44,7 +44,7 @@ export const reviews: Review[] = [
     rating: 4,
     date: "2026-04",
     text: "I felt that the renovations to this older home were done well and with care and matched the pictures well. The place was clean as well. Getting to downtown was an easy 10 minute drive.",
-    hostResponse: "Thanks for the kind words, David! We put a lot of care into the renovation and we're happy it showed. Hope to host you again on your next Niagara Falls visit!",
+    hostResponse: "Thanks for the kind words, David! We put a lot of care into the renovation and we're happy it showed. Hope to welcome you again on your next Niagara Falls visit!",
   },
   {
     id: "r2-2",
