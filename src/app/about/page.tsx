@@ -50,7 +50,7 @@ export default function AboutPage() {
     name: "Bonomo Capital Group",
     legalName: "Bonomo Capital Group",
     url: baseUrl,
-    logo: `${baseUrl}/logo.png`,
+    logo: `${baseUrl}/bonomo-logo-square.png`,
     description:
       "A real estate investment firm acquiring, building, and redeveloping residential property, holding a growing rental portfolio, and operating in private credit and private equity.",
     foundingDate: "2024",
