@@ -109,7 +109,7 @@ const posts: BlogPost[] = [
 
       <h2>Where to Stay Near Niagara Falls</h2>
       <p>Hotels near the Falls tend to be overpriced, especially during peak season. A smarter option is booking a vacation rental in one of the quiet residential neighborhoods just minutes from the State Park. You get more space, a full kitchen for saving on meals, free parking, and a genuine neighborhood experience.</p>
-      <p><a href="/properties">Bonomo Capital Group has cozy, updated stays in Niagara Falls, NY</a> that are just a short drive from the State Park, Clifton Hill, and the casino district. With comfortable beds, fast WiFi, and washer/dryer access, they make an ideal home base for exploring the Falls at your own pace.</p>
+      <p><a href="/properties">Bonomo Capital Group has cozy, updated stays in Niagara Falls, NY</a> that are just a short drive from the State Park, Clifton Hill, and the casino district. With comfortable beds, fast WiFi, and washer/dryer access, they make an ideal base for exploring the Falls at your own pace.</p>
 
       <h3>Money-Saving Tips</h3>
       <p>Purchase a Niagara Falls USA Discovery Pass for bundled admission to the Maid of the Mist, Cave of the Winds, Aquarium of Niagara, and the Niagara Gorge Discovery Center. The pass saves roughly 25% compared to buying individual tickets. Also consider packing lunch and eating in the park — restaurant prices near the Falls carry a significant tourist markup.</p>
@@ -268,7 +268,7 @@ const posts: BlogPost[] = [
       </ul>
 
       <h2>Where to Stay with Your Pet Near Niagara Falls</h2>
-      <p><a href="/properties/niagara-falls">Our Niagara Falls vacation rentals</a> welcome pets at no additional charge. Each property offers a comfortable home base with full kitchens, free parking, and quiet residential settings just minutes from the State Park and all major attractions. Your pet will feel right at home — and so will you. Book direct with Bonomo Capital Group and skip the platform fees and hidden pet charges that hotels and third-party sites tack on.</p>
+      <p><a href="/properties/niagara-falls">Our Niagara Falls vacation rentals</a> welcome pets at no additional charge. Each property offers a comfortable base with full kitchens, free parking, and quiet residential settings just minutes from the State Park and all major attractions. Your pet will feel right at home — and so will you. Book direct with Bonomo Capital Group and skip the platform fees and hidden pet charges that hotels and third-party sites tack on.</p>
     `,
     author: "Bonomo Capital Group",
     publishedAt: "2026-03-15",
@@ -352,7 +352,7 @@ const posts: BlogPost[] = [
       <p>EaDo is the heart of Houston's craft beer scene. <strong>8th Wonder Brewery</strong> is the neighborhood anchor, famous for their Rocket Fuel Vietnamese Coffee Porter and enormous taproom with food trucks and live music. <strong>True Anomaly Brewing</strong> focuses on hop-forward IPAs in a space-themed taproom. <strong>Sigma Brewing</strong> is family-friendly with a large outdoor area, yard games, and rotating food trucks. All three are within walking distance of each other, making a self-guided brewery crawl one of the best activities in the neighborhood.</p>
 
       <h2>Arts and Culture</h2>
-      <p>EaDo is an open-air gallery. Massive murals cover warehouse walls along Harrisburg Boulevard, Leeland Street, and St. Emanuel Street. The neighborhood is part of the East End Cultural District, which hosts regular art walks, gallery openings, and cultural festivals. The Houston Graffiti Building and the colorful walls near the EADO METRORail station are particularly photogenic.</p>
+      <p>EaDo is an open-air gallery. Massive murals cover warehouse walls along Harrisburg Boulevard, Leeland Street, and St. Emanuel Street. The neighborhood is part of the East End Cultural District, which holds regular art walks, gallery openings, and cultural festivals. The Houston Graffiti Building and the colorful walls near the EADO METRORail station are particularly photogenic.</p>
 
       <h2>Sports and Entertainment</h2>
       <p><strong>Minute Maid Park</strong> is home to the Houston Astros. <strong>Toyota Center</strong> is home to the Houston Rockets, major concerts, and UFC events. <strong>713 Music Hall</strong> at POST Houston is a 5,000-capacity live music venue with outstanding acoustics. And <strong>Shell Energy Stadium</strong> (formerly BBVA Stadium) is home to the Houston Dynamo and Houston Dash soccer teams. On any given weekend, there are multiple sporting events and concerts within walking distance of each other.</p>
@@ -388,7 +388,7 @@ const posts: BlogPost[] = [
       <p>Located just a few minutes from the Falls, the Aquarium of Niagara is a compact but engaging attraction for younger children. Sea lion shows, penguin feedings, and hands-on touch tanks keep kids entertained for an hour or two. It is also a great rainy-day backup plan if the weather does not cooperate.</p>
 
       <h3>Niagara Falls State Park</h3>
-      <p>America's oldest state park is free to enter and offers gentle paved paths perfect for strollers. Walk to Goat Island for up-close views of the rapids above the Falls. The Observation Tower extends out over the gorge for panoramic views. In summer, the park hosts family-friendly events and ranger-led programs.</p>
+      <p>America's oldest state park is free to enter and offers gentle paved paths perfect for strollers. Walk to Goat Island for up-close views of the rapids above the Falls. The Observation Tower extends out over the gorge for panoramic views. In summer, the park holds family-friendly events and ranger-led programs.</p>
 
       <h3>Niagara Gorge Discovery Center</h3>
       <p>This small museum at the edge of the gorge teaches kids about the geology, ecology, and history of Niagara Falls through interactive exhibits. The highlight is a 30-minute film about daredevils who went over the Falls in barrels — kids find it absolutely fascinating. Admission is included in the Discovery Pass.</p>
@@ -672,7 +672,7 @@ const posts: BlogPost[] = [
       <p>Houston's East Downtown neighborhood has everything a great bachelorette party needs: walkable bars and breweries, live music venues, Instagram-worthy murals, diverse restaurants, and vacation rentals big enough to fit the whole crew. Unlike Midtown or Washington Avenue — where you are fighting for overpriced tables in crowded clubs — EaDo offers a more relaxed, creative vibe where your group can spread out, explore, and actually enjoy each other's company. Plus, staying in a vacation rental means no noise complaints from hotel neighbors and no cramming eight people into two hotel rooms.</p>
 
       <h2>Where to Stay: Vacation Rentals vs. Hotels</h2>
-      <p>A bachelorette party in a hotel means splitting into multiple rooms, dealing with strict noise policies, and paying $30 per car for parking. A vacation rental in EaDo gives your group a single home base with a living room for getting ready together, a full kitchen for morning mimosas and late-night snacks, multiple bathrooms so no one is fighting over mirror time, and free parking for everyone who drove. <a href="/properties/houston">Our EaDo properties</a> sleep groups comfortably and are located within walking distance of bars, restaurants, and venues — so nobody needs to be the designated driver.</p>
+      <p>A bachelorette party in a hotel means splitting into multiple rooms, dealing with strict noise policies, and paying $30 per car for parking. A vacation rental in EaDo gives your group a single base with a living room for getting ready together, a full kitchen for morning mimosas and late-night snacks, multiple bathrooms so no one is fighting over mirror time, and free parking for everyone who drove. <a href="/properties/houston">Our EaDo properties</a> sleep groups comfortably and are located within walking distance of bars, restaurants, and venues — so nobody needs to be the designated driver.</p>
 
       <h2>Day One: Brewery Crawl and Murals</h2>
       <h3>Morning: Brunch and Coffee</h3>
@@ -731,7 +731,7 @@ const posts: BlogPost[] = [
       <p>Niagara Falls, NY is significantly more affordable than its Canadian counterpart. Vacation rentals, restaurants, and attractions on the American side cost less across the board. Our vacation rentals near the Falls offer full stays with kitchens, parking, and multiple bedrooms at prices that undercut even budget hotels on the Canadian side. The favorable exchange rate (for American visitors staying stateside) is a bonus — everything from gas to groceries is cheaper on the NY side.</p>
 
       <h3>Authenticity</h3>
-      <p>The American side of Niagara Falls is less commercialized than the Canadian side. Clifton Hill on the Ontario side is a neon-lit strip of wax museums, haunted houses, and chain restaurants — fun for an afternoon, but overwhelming as a home base. The NY side offers a quieter, more residential experience. You are staying in a real neighborhood, shopping at real grocery stores, and eating at local restaurants rather than tourist traps.</p>
+      <p>The American side of Niagara Falls is less commercialized than the Canadian side. Clifton Hill on the Ontario side is a neon-lit strip of wax museums, haunted houses, and chain restaurants — fun for an afternoon, but overwhelming as a base. The NY side offers a quieter, more residential experience. You are staying in a real neighborhood, shopping at real grocery stores, and eating at local restaurants rather than tourist traps.</p>
 
       <h2>The Case for Niagara-on-the-Lake</h2>
       <h3>Wine Country</h3>
@@ -961,7 +961,7 @@ const posts: BlogPost[] = [
       <p>True Anomaly takes a curated approach to their food truck partnerships, often featuring the same trusted vendors on specific days of the week. This means you can plan ahead — if you know Thursday is pizza night at True Anomaly, you can build your evening around it. The outdoor patio is dog-friendly, and the IPA-heavy tap list pairs well with spicier truck fare like Nashville hot chicken, Korean fried chicken, and jalapeño-centric Tex-Mex.</p>
 
       <h3>Sigma Brewing Company — Harrisburg Boulevard</h3>
-      <p>Sigma's large outdoor area and family-friendly atmosphere make it a favorite for food truck dining with kids. The trucks that park here tend to lean casual and crowd-pleasing — think burgers, chicken tenders, tacos, and mac and cheese. Sigma also hosts special food truck events and markets on select weekends, bringing three or four trucks together at once for a mini food festival.</p>
+      <p>Sigma's large outdoor area and family-friendly atmosphere make it a favorite for food truck dining with kids. The trucks that park here tend to lean casual and crowd-pleasing — think burgers, chicken tenders, tacos, and mac and cheese. Sigma also holds special food truck events and markets on select weekends, bringing three or four trucks together at once for a mini food festival.</p>
 
       <h2>Must-Try Food Truck Cuisines</h2>
       <h3>BBQ</h3>
@@ -988,7 +988,7 @@ const posts: BlogPost[] = [
       <p>When the Astros are playing at Minute Maid Park or there is a concert at Toyota Center or 713 Music Hall, the food truck presence in EaDo doubles. Trucks park along the streets leading to the venues, and the brewery lots bring in extra vendors to handle the crowd. Arrive two hours before an event to eat at a food truck instead of paying stadium prices. A full meal from a truck costs $10 to $15, versus $20 to $30 for the same quality inside the venue.</p>
 
       <h2>Stay in EaDo and Eat Your Way Through Houston</h2>
-      <p>The beauty of staying in EaDo is that the food comes to you. Every night, a different truck parks at a different brewery within walking distance of <a href="/properties/houston">our vacation rentals</a>. You can eat a different cuisine every night of the week without ever driving. Pair that with the neighborhood's sit-down restaurants — <a href="/blog/best-restaurants-near-minute-maid-park">read our full EaDo dining guide</a> — and you have one of the most diverse, affordable, and exciting food scenes in the country, all from the comfort of your EaDo home base. Book direct with <a href="/properties">Bonomo Capital Group</a> for the best rates.</p>
+      <p>The beauty of staying in EaDo is that the food comes to you. Every night, a different truck parks at a different brewery within walking distance of <a href="/properties/houston">our vacation rentals</a>. You can eat a different cuisine every night of the week without ever driving. Pair that with the neighborhood's sit-down restaurants — <a href="/blog/best-restaurants-near-minute-maid-park">read our full EaDo dining guide</a> — and you have one of the most diverse, affordable, and exciting food scenes in the country, all from the comfort of your EaDo base. Book direct with <a href="/properties">Bonomo Capital Group</a> for the best rates.</p>
     `,
     author: "Bonomo Capital Group",
     publishedAt: "2026-05-05",
@@ -1052,7 +1052,7 @@ const posts: BlogPost[] = [
       <h2>Our Verdict: Do Both</h2>
       <p>If your schedule allows, do both. They are complementary experiences — Maid of the Mist gives you the sweeping panoramic view and the sense of scale, while Cave of the Winds puts you in the heart of the Falls at a visceral, physical level. Do Cave of the Winds first (it is more intense and you will already be soaked), then dry off for an hour over lunch, and do Maid of the Mist in the afternoon. Buy the Niagara Falls USA Discovery Pass to bundle both attractions with the Aquarium of Niagara and the Gorge Discovery Center at a 25% discount.</p>
 
-      <h2>Where to Dry Off: Your Home Base Near the Falls</h2>
+      <h2>Where to Dry Off: Your Base Near the Falls</h2>
       <p>After getting drenched at both attractions, you will want a place to change, shower, and regroup that is not a cramped hotel bathroom. <a href="/properties/niagara-falls">Our Niagara Falls vacation rentals</a> are just minutes from the State Park and offer full stays with washer and dryer (for those soaked clothes), multiple bathrooms, and comfortable living spaces where you can decompress. Book direct with Bonomo Capital Group — no platform fees, no hidden charges, and all the space you need to enjoy your Niagara Falls trip in comfort.</p>
     `,
     author: "Bonomo Capital Group",

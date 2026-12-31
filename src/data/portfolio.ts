@@ -88,7 +88,7 @@ export const portfolio: PortfolioAsset[] = [
     units: 1,
     status: "Operating · Flagship",
     summary:
-      "The firm's flagship luxury residence — a design-forward beach property on Scenic 30A in Inlet Beach, Florida, a short walk from sugar-white sand and the shops of Rosemary Beach.",
+      "The firm's flagship luxury stay — a design-forward beach property on Scenic 30A in Inlet Beach, Florida, a short walk from sugar-white sand and the shops of Rosemary Beach.",
   },
   {
     id: "independence-heights",
@@ -99,7 +99,7 @@ export const portfolio: PortfolioAsset[] = [
     units: 5,
     status: "Under construction",
     summary:
-      "A ground-up build in Houston's Independence Heights — a boutique-hotel-style residence of five rentable rooms, with a main suite and full kitchen on the first floor. Designed and furnished in-house for short-term stays.",
+      "A ground-up build in Houston's Independence Heights — a boutique-hotel-style building of five rentable rooms, with a main suite and full kitchen on the first floor. Designed and furnished in-house for short-term stays.",
   },
 ];
 
