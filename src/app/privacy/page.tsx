@@ -51,10 +51,10 @@ export default function PrivacyPolicyPage() {
               Bonomo Capital Group (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or
               &ldquo;our&rdquo;) operates the website{" "}
               <a
-                href="https://www.byblb.com"
+                href="https://bonomocapital.com"
                 className="font-medium text-accent-dark transition-colors duration-200 hover:text-foreground"
               >
-                www.byblb.com
+                bonomocapital.com
               </a>{" "}
               and the vacation rental brand &ldquo;Bonomo Capital Group.&rdquo;
               This Privacy Policy describes how we collect, use, disclose, and
@@ -322,10 +322,10 @@ export default function PrivacyPolicyPage() {
               <p>
                 <span className="font-medium text-foreground">Website:</span>{" "}
                 <a
-                  href="https://www.byblb.com"
+                  href="https://bonomocapital.com"
                   className="font-medium text-accent-dark transition-colors duration-200 hover:text-foreground"
                 >
-                  www.byblb.com
+                  bonomocapital.com
                 </a>
               </p>
             </div>
