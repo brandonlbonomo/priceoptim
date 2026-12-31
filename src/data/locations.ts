@@ -36,9 +36,9 @@ export const locations: Location[] = [
     stateFullName: "New York",
     title: "Vacation Rentals in Niagara Falls, NY",
     description:
-      "Discover our cozy vacation rentals near Niagara Falls State Park. Each home offers the comfort and space of a full house — perfect for families, couples, and small groups visiting the Falls. Enjoy fully equipped kitchens, free parking, pet-friendly accommodations, and a quiet residential setting just minutes from Maid of the Mist, Cave of the Winds, and Seneca Niagara Casino. Book direct for the best rates.",
+      "Discover our cozy vacation rentals near Niagara Falls State Park. Each stay offers room to settle in — perfect for families, couples, and small groups visiting the Falls. Enjoy fully equipped kitchens, free parking, pet-friendly accommodations, and a quiet residential setting just minutes from Maid of the Mist, Cave of the Winds, and Seneca Niagara Casino. Book direct for the best rates.",
     metaDescription:
-      "Book vacation rentals near Niagara Falls State Park in Niagara Falls, NY. Pet-friendly homes with full kitchens, free parking & WiFi. No platform fees — book direct.",
+      "Book vacation rentals near Niagara Falls State Park in Niagara Falls, NY. Pet-friendly stays with full kitchens, free parking & WiFi. No platform fees — book direct.",
     attractions: [
       "Niagara Falls State Park",
       "Maid of the Mist",

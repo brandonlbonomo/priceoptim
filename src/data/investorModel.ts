@@ -63,13 +63,13 @@ export const cashFlowProjection = {
     },
     {
       key: "plus1",
-      label: "+1 home / year",
+      label: "+1 property / year",
       color: SERIES_COLORS.gold,
       values: [59884, 97138, 112628, 128262, 144045, 159983, 176082, 192349, 208792, 225416],
     },
     {
       key: "plus2",
-      label: "+2 homes / year",
+      label: "+2 properties / year",
       color: SERIES_COLORS.teal,
       values: [59884, 109138, 136628, 164262, 192045, 219983, 248082, 276349, 304792, 333416],
     },

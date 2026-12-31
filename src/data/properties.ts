@@ -76,7 +76,7 @@ export const properties: Property[] = [
     id: "unit-2",
     name: "Niagara Falls Retreat",
     slug: "niagara-falls-retreat",
-    tagline: "Newly updated Niagara Falls home — walk to attractions",
+    tagline: "Newly updated Niagara Falls stay — walk to attractions",
     description:
       "This newly renovated 2-bedroom Niagara Falls vacation rental is perfect for families or couples looking for a comfortable home base. Located in a quiet residential neighborhood, you're just minutes from the Maid of the Mist, Cave of the Winds, Rainbow Bridge, and Niagara Falls State Park. The home features modern furnishings, a fully equipped kitchen, high-speed Wi-Fi, free parking, and a pet-friendly policy. Save on your next Niagara Falls trip by booking directly with Bonomo Capital Group — no platform fees, no middleman.",
     location: {
@@ -128,7 +128,7 @@ export const properties: Property[] = [
     slug: "niagara-gorge-getaway-26b",
     tagline: "2-bed, 2-bath Niagara Falls rental near State Park & casinos",
     description:
-      "The Gorge Getaway is a freshly updated 2-bedroom, 2-bathroom vacation home in Niagara Falls, New York. Perfect for families visiting Niagara Falls State Park, Whirlpool State Park, and the Niagara Gorge Discovery Center. This clean, modern space offers a full kitchen, laundry, fast Wi-Fi, free parking, and a quiet neighborhood setting — all within a short drive of Clifton Hill, Seneca Niagara Casino, and the Outlet Collection at Niagara. Book your Niagara Falls vacation rental directly with Bonomo Capital Group for the best rate guaranteed.",
+      "The Gorge Getaway is a freshly updated 2-bedroom, 2-bathroom vacation stay in Niagara Falls, New York. Perfect for families visiting Niagara Falls State Park, Whirlpool State Park, and the Niagara Gorge Discovery Center. This clean, modern space offers a full kitchen, laundry, fast Wi-Fi, free parking, and a quiet neighborhood setting — all within a short drive of Clifton Hill, Seneca Niagara Casino, and the Outlet Collection at Niagara. Book your Niagara Falls vacation rental directly with Bonomo Capital Group for the best rate guaranteed.",
     location: {
       city: "Niagara Falls",
       state: "NY",
@@ -174,7 +174,7 @@ export const properties: Property[] = [
   },
   {
     id: "unit-4",
-    name: "Luxury 3BR Home | Private Yard | Near Stadiums",
+    name: "Luxury 3BR Stay | Private Yard | Near Stadiums",
     slug: "houston-everton-luxury-3br",
     tagline: "Spacious Houston vacation rental in EaDo with private backyard",
     description:

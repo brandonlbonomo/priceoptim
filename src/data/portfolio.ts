@@ -66,7 +66,7 @@ export const portfolio: PortfolioAsset[] = [
     units: 1,
     status: "Operating",
     summary:
-      "A single-family Houston residence renovated end-to-end and operated as a design-forward short-term rental.",
+      "A single-family Houston property renovated end-to-end and operated as a design-forward short-term rental.",
   },
   {
     id: "omega",
@@ -88,7 +88,7 @@ export const portfolio: PortfolioAsset[] = [
     units: 1,
     status: "Operating · Flagship",
     summary:
-      "The firm's flagship luxury residence — a design-forward beach home on Scenic 30A in Inlet Beach, Florida, a short walk from sugar-white sand and the shops of Rosemary Beach.",
+      "The firm's flagship luxury residence — a design-forward beach property on Scenic 30A in Inlet Beach, Florida, a short walk from sugar-white sand and the shops of Rosemary Beach.",
   },
   {
     id: "independence-heights",
