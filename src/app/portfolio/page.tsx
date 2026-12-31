@@ -41,7 +41,7 @@ export default function PortfolioPage() {
         tone="dark"
         eyebrow="The Portfolio"
         title="Property we own, redevelop, and hold."
-        intro="Bonomo Capital Group builds a portfolio of residential real estate across Houston, Niagara Falls, and Florida's Scenic 30A — acquiring, renovating, and operating homes as income-producing assets under management. We hold for the long term, with tenants and guests in place."
+        intro="Bonomo Capital Group builds a portfolio of residential real estate across Houston, Niagara Falls, and Florida's Scenic 30A — acquiring, renovating, and operating spaces as income-producing assets under management. We hold for the long term, with tenants and guests in place."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Portfolio" }]}
       />
 
@@ -92,7 +92,7 @@ export default function PortfolioPage() {
                 <p>
                   We acquire residential property in markets we understand,
                   improve it to a standard we would live in ourselves, and hold
-                  it as a long-term asset rather than trading it. Some homes serve
+                  it as a long-term asset rather than trading it. Some spaces serve
                   long-term tenants; others operate as hospitality-grade
                   short-term rentals. All are managed with the same discipline.
                 </p>
