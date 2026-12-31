@@ -23,8 +23,8 @@ export default function ContactPage() {
     name: "Bonomo Capital Group",
     legalName: "Bonomo Capital Group",
     url: baseUrl,
-    logo: `${baseUrl}/logo.png`,
-    image: `${baseUrl}/logo.png`,
+    logo: `${baseUrl}/bonomo-logo-square.png`,
+    image: `${baseUrl}/bonomo-logo-square.png`,
     telephone: "+1-516-650-6653",
     email: "info@bonomocapital.com",
     geo: {
