@@ -31,7 +31,7 @@ export function Footer() {
           <div>
             <Link href="/" aria-label="Bonomo Capital Group — home" className="inline-block">
               <Image
-                src="/bonomo-logo-light.png"
+                src="/bonomo-logo-navy.png"
                 alt="Bonomo Capital Group"
                 width={1578}
                 height={520}
