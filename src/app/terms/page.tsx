@@ -136,7 +136,7 @@ export default function TermsPage() {
               </p>
               <p className="mt-4 text-[15px] leading-relaxed text-muted">
                 You agree not to exceed the maximum occupancy stated in the
-                listing, host unauthorized events or parties, smoke inside the
+                listing, hold unauthorized events or parties, smoke inside the
                 property (unless expressly permitted), or engage in any illegal
                 activity on the premises.
               </p>
