@@ -6,13 +6,13 @@ const pillars = [
     no: "01",
     title: "Acquisition & Development",
     body:
-      "We acquire, build, and redevelop residential property — creating value through disciplined renovation and repositioning of homes in markets we know well.",
+      "We acquire, build, and redevelop residential property — creating value through disciplined renovation and repositioning of property in markets we know well.",
   },
   {
     no: "02",
     title: "Rental Portfolio",
     body:
-      "We hold and operate a growing portfolio of rental homes, short- and long-term, with tenants in place — income-producing assets under management, held for the long run.",
+      "We hold and operate a growing portfolio of rental spaces, short- and long-term, with tenants in place — income-producing assets under management, held for the long run.",
   },
   {
     no: "03",
