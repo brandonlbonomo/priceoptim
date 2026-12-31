@@ -96,7 +96,7 @@ export default function NomoCollectionPage() {
               Elevated stays, booked direct
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-[16px] leading-relaxed text-charcoal/75">
-              The same homes and hosts you trust — now with their own home online.
+              The same homes and team you trust — now with their own home online.
               Design-forward boutique stays in Houston and on Florida&apos;s Scenic
               30A. Skip the platform fees and book straight with us.
             </p>
