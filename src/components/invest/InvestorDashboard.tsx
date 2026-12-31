@@ -62,7 +62,7 @@ export function InvestorDashboard() {
       {/* Projection — the hero chart */}
       <ChartCard
         title="10-year net cash flow projection"
-        subtitle="Current portfolio compounding organically, plus expansion scenarios of one or two new homes per year."
+        subtitle="Current portfolio compounding organically, plus expansion scenarios of one or two new properties per year."
       >
         <CashFlowProjectionChart />
       </ChartCard>
