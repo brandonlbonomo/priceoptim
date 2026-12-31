@@ -122,11 +122,11 @@ export default function AboutPage() {
             <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 text-center sm:flex-row sm:text-left">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/founder-brandon-bonomo.jpg"
+                src="/founder-brandon-bonomo.jpg?v=2"
                 alt="Brandon Bonomo, founder of Bonomo Capital Group"
                 width={176}
                 height={176}
-                className="h-44 w-44 flex-none rounded-full object-cover"
+                className="h-44 w-44 flex-none rounded-full object-cover object-[50%_20%]"
               />
               <div>
                 <p className="eyebrow">Founder</p>
