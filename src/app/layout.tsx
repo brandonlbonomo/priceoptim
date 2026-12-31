@@ -66,6 +66,11 @@ export default function RootLayout({
     "@type": "Organization",
     name: "Bonomo Capital Group",
     legalName: "Bonomo Capital Group",
+    subOrganization: {
+      "@type": "Organization",
+      name: "The NoMo Collection",
+      url: "https://thenomocollection.com",
+    },
     url: baseUrl,
     logo: `${baseUrl}/bonomo-logo-square.png`,
     description:
