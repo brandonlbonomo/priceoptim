@@ -52,10 +52,10 @@ export default function TermsPage() {
               <p className="mt-4 text-[15px] leading-relaxed text-muted">
                 By accessing or using the website located at{" "}
                 <a
-                  href="https://www.byblb.com"
+                  href="https://bonomocapital.com"
                   className="font-medium text-accent-dark transition-colors duration-200 hover:text-foreground"
                 >
-                  www.byblb.com
+                  bonomocapital.com
                 </a>{" "}
                 (the &ldquo;Site&rdquo;) or booking a vacation rental through
                 Bonomo Capital Group, operated by Bonomo Capital Group
@@ -226,10 +226,10 @@ export default function TermsPage() {
                 <p>
                   <span className="font-medium text-foreground">Website:</span>{" "}
                   <a
-                    href="https://www.byblb.com"
+                    href="https://bonomocapital.com"
                     className="font-medium text-accent-dark transition-colors duration-200 hover:text-foreground"
                   >
-                    www.byblb.com
+                    bonomocapital.com
                   </a>
                 </p>
                 <p>
