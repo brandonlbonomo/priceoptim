@@ -208,3 +208,23 @@ a, button, select, input,
 .logo-glow {
   text-shadow: none;
 }
+
+/* === Redesign Dec 31 2026: dark type, one accent on clickables, white space === */
+header.glass{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+h1,h2,h3{color:#1D1D1F!important}
+.eyebrow,.text-gold,.text-gold-dark,.text-gold-light,[class*="text-gold"]{color:#6E6E73!important}
+.rule-gold,[class*="bg-gold"]{background:#D2D2D7!important}
+[class*="border-gold"]{border-color:#D2D2D7!important}
+.hero-gradient{background:#F5F5F7!important}
+.hero-gradient.noise::before,.hero-gradient.noise::after{display:none!important}
+.hero-gradient [class*="text-white"],.hero-gradient p,.hero-gradient span,.hero-gradient dt,.hero-gradient dd,.hero-gradient div{color:#3A3A3C!important}
+.hero-gradient [class*="border-white"],.hero-gradient [class*="divide-white"]>*{border-color:#D2D2D7!important}
+.hero-gradient input,footer input{background:#fff!important;border:1px solid #D2D2D7!important;color:#1D1D1F!important}
+/* one colour, only on things you can click */
+main a[class*="tracking-"][class*="rounded"],header a[class*="rounded"],main button[type=submit],footer button[type=submit]{background:#172A38!important;border:1px solid #172A38!important;color:#fff!important}
+main a[class*="tracking-"][class*="rounded"] *,footer button[type=submit] *,main button[type=submit] *{color:#fff!important}
+main a[class*="tracking-"][class*="rounded"]+a[class*="rounded"]{background:#fff!important;color:#172A38!important}
+footer{background:#F5F5F7!important;color:#3A3A3C!important}
+footer [class*="text-white"],footer p,footer a,footer h3,footer h4,footer span,footer div{color:#3A3A3C!important}
+footer [class*="border-white"]{border-color:#D2D2D7!important}
+footer form{flex-wrap:wrap} footer form input{min-width:0;width:100%}
