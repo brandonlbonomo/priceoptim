@@ -31,7 +31,7 @@ const pillars = [
   {
     icon: Sparkles,
     title: "Elevated stays",
-    body: "Homes chosen and finished to a higher standard — spaces that feel considered from the doorway in.",
+    body: "Spaces chosen and finished to a higher standard — spaces that feel considered from the doorway in.",
   },
   {
     icon: Palette,
@@ -96,7 +96,7 @@ export default function NomoCollectionPage() {
               Elevated stays, booked direct
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-[16px] leading-relaxed text-charcoal/75">
-              The same homes and team you trust — now with their own home online.
+              The same spaces and team you trust, now with their own address online.
               Design-forward boutique stays in Houston and on Florida&apos;s Scenic
               30A. Skip the platform fees and book straight with us.
             </p>
