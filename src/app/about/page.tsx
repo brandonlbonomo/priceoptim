@@ -115,6 +115,33 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      {/* Founder */}
+      <section className="pb-20 sm:pb-28">
+        <Container>
+          <ScrollReveal>
+            <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 text-center sm:flex-row sm:text-left">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/founder-brandon-bonomo.jpg"
+                alt="Brandon Bonomo, founder of Bonomo Capital Group"
+                width={176}
+                height={176}
+                className="h-44 w-44 flex-none rounded-full object-cover"
+              />
+              <div>
+                <p className="eyebrow">Founder</p>
+                <h2 className="mt-4 font-display text-3xl font-medium tracking-tight text-hunter">
+                  Brandon Bonomo
+                </h2>
+                <p className="mt-3 text-[16px] leading-relaxed text-muted">
+                  Brandon Bonomo is the founder of Bonomo Capital Group.
+                </p>
+              </div>
+            </div>
+          </ScrollReveal>
+        </Container>
+      </section>
+
       {/* Stats */}
       <section className="border-y border-hunter/10 bg-cream">
         <Container>
