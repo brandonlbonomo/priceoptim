@@ -63,13 +63,13 @@ export default function NomoCollectionPage() {
               width={886}
               height={886}
               priority
-              className="mx-auto h-auto w-[380px] sm:w-[560px]"
+              className="mx-auto h-auto w-[290px] sm:w-[440px]"
             />
 
             <p className="mx-auto -mt-2 max-w-xl text-[17px] font-light leading-relaxed text-charcoal/75">
-              A curated collection of elevated, boutique stays. Our vacation
-              rentals now live on their own — book directly for the best rate,
-              thoughtful design, and hospitality that actually shows up.
+              A collection of boutique stays in Houston and Rosemary Beach,
+              designed and operated by our team. Reserve direct at
+              The NoMo Collection, a Bonomo Capital Group company.
             </p>
 
             <div className="mt-9 flex flex-col items-center gap-4">
