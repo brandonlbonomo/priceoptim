@@ -171,7 +171,7 @@ export default function ContactPage() {
                 </h3>
               </div>
               <p className="mt-3 text-[14px] leading-relaxed text-muted">
-                Cozy homes near Niagara Falls State Park, Maid of the Mist, and
+                Cozy stays near Niagara Falls State Park, Maid of the Mist, and
                 Seneca Niagara Casino. Pet-friendly with free parking.
               </p>
               <p className="mt-4 text-[13px] font-medium text-accent-dark">
@@ -190,7 +190,7 @@ export default function ContactPage() {
                 </h3>
               </div>
               <p className="mt-3 text-[14px] leading-relaxed text-muted">
-                Florida&apos;s Scenic 30A — a design-forward beach residence in
+                Florida&apos;s Scenic 30A — a design-forward beach stay in
                 Inlet Beach, a short walk from sugar-white sand and the shops of
                 Rosemary Beach.
               </p>
