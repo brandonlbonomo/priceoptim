@@ -74,7 +74,7 @@ export default function AboutPage() {
         tone="dark"
         eyebrow="About the Firm"
         title="A real estate firm built to own."
-        intro="Bonomo Capital Group (Bonomo Capital Group) acquires, builds, and redevelops residential property; holds a growing portfolio of rental homes with long-term tenants; and operates in private credit and private equity — all anchored to real assets in markets we know."
+        intro="Bonomo Capital Group (Bonomo Capital Group) acquires, builds, and redevelops residential property; holds a growing portfolio of rental spaces with long-term tenants; and operates in private credit and private equity — all anchored to real assets in markets we know."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
       />
 
@@ -99,7 +99,7 @@ export default function AboutPage() {
                   portfolio across Houston, Niagara Falls, and Florida's Scenic 30A.
                 </p>
                 <p>
-                  Some of our homes serve long-term tenants — including
+                  Some of our spaces serve long-term tenants — including
                   participants in the Section 8 program — while others operate as
                   professionally run short-term rentals. Alongside the property we
                   own directly, we deploy private credit and private equity behind
@@ -222,7 +222,7 @@ export default function AboutPage() {
                   href: "/nomo-collection",
                   city: "30A, FL",
                   body:
-                    "Florida's Scenic 30A — a design-forward beach residence in Inlet Beach, a short walk from sugar-white sand and the shops of Rosemary Beach.",
+                    "Florida's Scenic 30A — a design-forward beach stay in Inlet Beach, a short walk from sugar-white sand and the shops of Rosemary Beach.",
                   cta: "Explore 30A",
                 },
               ].map((loc) => (
@@ -255,7 +255,7 @@ export default function AboutPage() {
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-[16px] leading-relaxed text-muted">
               See what we own, learn how we deploy private capital, or book a stay
-              in one of our homes.
+              in one of our spaces.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button href="/portfolio">View the Portfolio</Button>
