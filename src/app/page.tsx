@@ -46,7 +46,7 @@ const pillars = [
 
 const css = `
 .gh{min-height:calc(100vh - 7rem);min-height:calc(100svh - 7rem);background:#0F1A30;color:#fff;display:flex;flex-direction:column;padding:44px clamp(18px,5vw,72px) 26px}
-.gh h1{font-size:clamp(40px,6vw,88px);line-height:.98;max-width:12em;margin:0}
+.gh h1{font-size:clamp(40px,6vw,88px);line-height:.98;max-width:12em;margin:0;color:#fff!important}
 .gh-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .gh-btn{display:inline-block;background:#fff;color:#1C2B4A;border-radius:999px;padding:13px 26px;font-weight:700;font-size:14px;white-space:nowrap}
 .gh-chart{flex:1;display:flex;align-items:stretch;gap:clamp(8px,2.2vw,30px);min-height:340px;margin-top:40px}
@@ -79,7 +79,7 @@ const css = `
 .hm-band{position:relative;display:block;height:80vh;overflow:hidden;color:#fff;text-align:center}
 .hm-band img{width:100%;height:100%;object-fit:cover}
 .hm-band div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:rgba(10,16,30,.42);padding:20px}
-.hm-band h2{font-size:clamp(48px,7vw,100px);line-height:1;margin:0 0 24px}
+.hm-band h2{font-size:clamp(48px,7vw,100px);line-height:1;margin:0 0 24px;color:#fff!important}
 `;
 
 export default function HomePage() {
