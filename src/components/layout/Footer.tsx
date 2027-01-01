@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { EmailForm } from "@/components/ui/EmailForm";
 
 const firmLinks = [
-  { href: "/portfolio", label: "Portfolio" },
+  { href: "/portfolio", label: "Performance" },
   { href: "/invest", label: "Invest" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

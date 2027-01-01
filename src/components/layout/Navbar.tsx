@@ -12,7 +12,7 @@ type NavItem = { href: string; label: string; children?: NavChild[] };
 
 const navLinks: NavItem[] = [
   { href: "/nomo-collection", label: "The Nomo Collection" },
-  { href: "/portfolio", label: "Portfolio" },
+  { href: "/portfolio", label: "Performance" },
   { href: "/invest", label: "Invest" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
