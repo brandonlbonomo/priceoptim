@@ -57,10 +57,13 @@ export default function PortfolioPage() {
               <h2 className="mt-5 font-display text-3xl font-medium tracking-tight text-hunter sm:text-4xl">
                 Assets under management
               </h2>
+              <p className="mt-2.5 font-display text-[28px] leading-tight text-hunter">$2.9M</p>
+              <p className="mt-2 text-[12px] leading-normal text-muted">
+                Estimated gross property value, before debt: latest appraisal
+                where available, otherwise purchase price. As of January 2027.
+              </p>
               <p className="mt-4 text-[16px] leading-relaxed text-muted">
-                Each property is sourced, improved, and operated in-house. We
-                describe strategy and standing only — acquisition prices,
-                valuations, and returns are shared privately with partners.
+                Each property is sourced, improved, and operated in-house.
               </p>
             </div>
           </ScrollReveal>
