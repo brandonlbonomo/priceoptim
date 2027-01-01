@@ -79,6 +79,7 @@ const css = `
 .hm-band{position:relative;display:block;height:80vh;overflow:hidden;color:#fff;text-align:center}
 .hm-band img{width:100%;height:100%;object-fit:cover}
 .hm-band div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:rgba(10,16,30,.42);padding:20px}
+.hm-band p{margin:0 0 12px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff!important}
 .hm-band h2{font-size:clamp(48px,7vw,100px);line-height:1;margin:0 0 24px;color:#fff!important}
 `;
 
@@ -162,6 +163,7 @@ export default function HomePage() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="https://thenomocollection.com/static/img/inlet-beach/h02.jpg" alt="The NoMo Collection Beach House" loading="lazy" />
         <div>
+          <p>Our affiliate brand</p>
           <h2 className={display.className}>The NoMo Collection</h2>
           <span className="gh-btn">Book a stay</span>
         </div>
