@@ -1,75 +1,99 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
-import { PageHeader } from "@/components/ui/PageHeader";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { AssetCard } from "@/components/portfolio/AssetCard";
-import { PortfolioStatStrip } from "@/components/portfolio/PortfolioStatStrip";
-import {
-  portfolio,
-  portfolioStats,
-  operatingRevenueRunRateAnnualK,
-} from "@/data/portfolio";
+import { portfolio } from "@/data/portfolio";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Performance",
   description:
-    "The Bonomo Capital Group portfolio — residential property owned, redeveloped, and operated across Houston, TX and Niagara Falls, NY. Short- and long-term rentals held for the long run.",
+    "Bonomo Capital Group performance and holdings: residential property owned, redeveloped, and operated across Houston, Niagara Falls, and Florida's Scenic 30A.",
   alternates: { canonical: "/portfolio" },
 };
 
-const stats = [
-  { value: portfolioStats.assets, label: "Properties owned" },
-  { value: portfolioStats.units, label: "Residential units" },
-  { value: portfolioStats.markets, label: "Markets" },
-  {
-    value: operatingRevenueRunRateAnnualK,
-    prefix: "$",
-    suffix: "K",
-    label: "Revenue run-rate",
-  },
-  // Only surface the under-construction tile when something is actually mid-build.
-  ...(portfolioStats.underConstruction > 0
-    ? [{ value: portfolioStats.underConstruction, label: "Under construction", live: true }]
-    : []),
+// Values are gross, before debt: latest appraisal where available, otherwise
+// purchase price. Comparisons are against January 2026. As of January 2027.
+type Stat = { label: string; value: string; change?: string; note: string; wide?: boolean };
+
+const headlineStats: Stat[] = [
+  { label: "Assets under management", value: "$2.9M", change: "116% vs last year", note: "vs $1.4M, Jan 2026", wide: true },
+  { label: "Units", value: "23", change: "64%", note: "vs 14 a year ago, incl. 5 being built" },
+  { label: "Properties", value: "7", change: "133%", note: "vs 3 a year ago" },
 ];
 
-export default function PortfolioPage() {
+const growthStats: Stat[] = [
+  { label: "Acquired in 2026", value: "$1.1M", change: "4 properties", note: "At purchase price" },
+  { label: "Units operating", value: "18", change: "29%", note: "vs 14, Jan 2026" },
+  { label: "Rooms in development", value: "5", change: "New in 2026", note: "Independence Heights, Houston" },
+  { label: "Guest rating", value: "4.89★", note: "155 guest reviews" },
+];
+
+function StatCard({ stat }: { stat: Stat }) {
+  return (
+    <div
+      className={`rounded-[6px] border border-hunter/10 bg-white px-4 py-[18px] ${
+        stat.wide ? "col-span-2 sm:col-span-1" : ""
+      }`}
+    >
+      <div className="mb-1.5 text-[10px] uppercase tracking-[0.08em] text-muted">
+        {stat.label}
+      </div>
+      <div className="font-display text-[26px] leading-tight text-hunter">
+        {stat.value}
+      </div>
+      {stat.change && (
+        <div className="mt-2 text-[12px] font-semibold text-[#1f7a3d]">
+          <span aria-label="up">▲</span> {stat.change}
+        </div>
+      )}
+      <div className="mt-1 text-[11px] leading-normal text-muted">{stat.note}</div>
+    </div>
+  );
+}
+
+export default function PerformancePage() {
   return (
     <>
-      <PageHeader
-        tone="dark"
-        eyebrow="The Portfolio"
-        title="Property we own, redevelop, and hold."
-        intro="Bonomo Capital Group builds a portfolio of residential real estate across Houston, Niagara Falls, and Florida's Scenic 30A — acquiring, renovating, and operating spaces as income-producing assets under management. We hold for the long term, with tenants and guests in place."
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Portfolio" }]}
-      />
-
-      {/* Stat strip — live portfolio status */}
-      <PortfolioStatStrip stats={stats} />
+      <section className="py-8 sm:py-14">
+        <Container>
+          <h1 className="font-display text-[28px] leading-tight text-hunter sm:text-4xl">
+            Performance
+          </h1>
+          <p className="mt-2.5 max-w-xl text-[14px] leading-relaxed text-muted">
+            Property we own, redevelop, and hold across Houston, Niagara Falls,
+            and Scenic 30A.
+          </p>
+          <div className="mt-7 grid grid-cols-2 gap-4 sm:grid-cols-3">
+            {headlineStats.map((stat) => (
+              <StatCard key={stat.label} stat={stat} />
+            ))}
+          </div>
+          <h2 className="mb-4 mt-10 font-display text-[18px] text-hunter">
+            Growth and operations
+          </h2>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+            {growthStats.map((stat) => (
+              <StatCard key={stat.label} stat={stat} />
+            ))}
+          </div>
+          <p className="mt-5 max-w-2xl text-[11px] leading-relaxed text-muted">
+            Unaudited, as of January 2027. Values are gross, before debt: latest
+            appraisal where available, otherwise purchase price. Past performance
+            does not guarantee future results.
+          </p>
+        </Container>
+      </section>
 
       {/* Asset grid */}
-      <section className="py-20 sm:py-28">
+      <section className="pb-16 pt-4 sm:pb-24">
         <Container>
-          <ScrollReveal>
-            <div className="max-w-2xl">
-              <p className="eyebrow">Holdings</p>
-              <h2 className="mt-5 font-display text-3xl font-medium tracking-tight text-hunter sm:text-4xl">
-                Assets under management
-              </h2>
-              <p className="mt-2.5 font-display text-[28px] leading-tight text-hunter">$2.9M</p>
-              <p className="mt-2 text-[12px] leading-normal text-muted">
-                Estimated gross property value, before debt: latest appraisal
-                where available, otherwise purchase price. As of January 2027.
-              </p>
-              <p className="mt-4 text-[16px] leading-relaxed text-muted">
-                Each property is sourced, improved, and operated in-house.
-              </p>
-            </div>
-          </ScrollReveal>
+          <h2 className="font-display text-[20px] font-medium text-hunter">
+            Holdings
+          </h2>
 
           <ScrollReveal variant="fade-up" delay={120} stagger={100}>
-            <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-3 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {portfolio.map((asset) => (
                 <AssetCard key={asset.id} asset={asset} />
               ))}
