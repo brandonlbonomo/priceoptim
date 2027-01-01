@@ -11,7 +11,6 @@ const tiles: { value: string; label: string; projected?: boolean }[] = [
   { value: "$1.63M", label: "Portfolio value" },
   { value: "$374K", label: "Portfolio equity" },
   { value: "1.39×", label: "Equity multiple on cash" },
-  { value: "$28.3K", label: "Revenue run-rate / mo" },
   { value: "22%", label: "Stabilized cash-on-cash", projected: true },
   {
     value: `${headline.units}`,
@@ -44,7 +43,7 @@ export function InvestorDashboard() {
       <div className="rounded-[6px] bg-white p-8 sm:p-10">
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
           {tiles.map((t) => (
-            <div key={t.label} className="text-center">
+            <div key={t.label} className="text-center last:col-span-2 sm:last:col-span-1">
               <div className="font-display text-3xl font-medium text-hunter sm:text-4xl">
                 {t.value}
                 {t.projected && (
