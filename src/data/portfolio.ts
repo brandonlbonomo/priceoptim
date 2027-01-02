@@ -99,7 +99,7 @@ export const portfolio: PortfolioAsset[] = [
     units: 5,
     status: "Under construction",
     summary:
-      "A ground-up build in Houston's Independence Heights — a boutique-hotel-style building of five rentable rooms, with a main suite and full kitchen on the first floor. Designed and furnished in-house for short-term stays.",
+      "A ground-up build in Houston's Independence Heights — a boutique building of five rentable rooms, with a main suite and full kitchen on the first floor. Designed and furnished in-house for short-term stays.",
   },
 ];
 
