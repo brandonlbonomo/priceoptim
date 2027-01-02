@@ -19,7 +19,7 @@ import type { AmenityCategory } from "@/types/property";
 export const metadata: Metadata = {
   title: "Amenities | Every Property Feature at a Glance",
   description:
-    "Explore all amenities included with our vacation rentals — free WiFi, full kitchens, free parking, pet-friendly options, streaming TV, and more. Every stay includes hotel-quality essentials at no extra cost.",
+    "Explore all amenities included with our vacation rentals — free WiFi, full kitchens, free parking, pet-friendly options, streaming TV, and more. Every stay includes premium essentials at no extra cost.",
   alternates: {
     canonical: "/amenities",
   },
@@ -63,7 +63,7 @@ const categoryMeta: Record<
     label: "Bathroom",
     icon: Bath,
     description:
-      "Fresh towels and hotel-quality toiletries provided for every guest.",
+      "Fresh towels and premium toiletries provided for every guest.",
   },
   bedroom: {
     label: "Bedroom",
